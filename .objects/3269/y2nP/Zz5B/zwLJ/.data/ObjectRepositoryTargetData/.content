@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7USGyITFLk2uA0pPbWLcnw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="8d18d0b5-2492-42e1-beca-83baf9dcedd6" CvTextArea="84, 415, 101, 16" CvTextArgument="Sales Orders" CvType="Text" DesignTimeRectangle="87, 410, 98, 26" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='                     Sales Orders                   ' tag='SPAN' /&gt;" Guid="07be6ef1-8e91-475b-b0e6-a38a7c73d2f9" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8d18d0b5-2492-42e1-beca-83baf9dcedd6" CvTextArea="85, 330, 43, 15" CvTextArgument="Sales" CvType="Text" DesignTimeRectangle="43, 324, 85, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Sales' tag='SPAN' type='' class='nav-name translatex-8 nav-text ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Sales' /&gt;" Guid="07e9f1f8-2fd8-43f9-b8f5-6489fe437097" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="162d76fe8ea7aebe407d3fb80a18d354.png" xmlns="">0LvnAmv14dESQvEceLZg67w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="B3lbdRqixkmw11z5nbo5Rg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="e1b75095-0342-4624-a473-d227b0f7db9a" CvTextArea="391, 466, 235, 18" CvTextArgument="Type or click to select an item." CvType="Text" DesignTimeRectangle="383, 454, 510, 66" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='lineitems-section' tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='TEXTAREA' /&gt;" Guid="7b372c3a-5047-4a27-bef1-e02d750e71d5" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e1b75095-0342-4624-a473-d227b0f7db9a" CvTextArea="331, 371, 90, 17" CvTextArgument="Item Table" CvType="Text" DesignTimeRectangle="333, 366, 88, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='lineitems-table-body' tag='SPAN' type='' class='font-normal text-semibold ms-4' aaname='Item Table' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Item Table' /&gt;" Guid="0b2e52a8-54b5-4f99-baa9-b4ea536f4b7e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2df81b578990cbe733b03c1620e757cb.png" xmlns="">0JImnY47PxEmHYkHizw6feg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

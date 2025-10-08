@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7Hcz-NngAkKlzVUFQyd2pA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="accounts.zoho.com/signin" CVScreenId="7f958347-8820-4636-a085-566fd1dc376c" CvElementArea="473, 753, 501, 59" CvTextArea="691, 774, 64, 21" CvTextArgument="Sign in" CvType="Button" DesignTimeRectangle="475, 755, 498, 55" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='nextbtn' tag='BUTTON' type='' class='btn blue' aaname='Sign in' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Sign in' /&gt;" Guid="0417634f-5a56-4eb1-80d7-4b9d608dead2" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='ZInventoryRef' title='Zoho Accounts' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7f958347-8820-4636-a085-566fd1dc376c" CvElementArea="473, 753, 501, 59" CvTextArea="691, 774, 64, 21" CvTextArgument="Sign in" CvType="Button" DesignTimeRectangle="694, 773, 61, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='nextbtn' tag='SPAN' type='' class='' aaname='Sign in' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Sign in' /&gt;" Guid="441cb01e-73ec-4c66-958f-e10611355e2b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="fe6c15a4120f4840d2e5936317691952.png" xmlns="">0NM95q0Ns-U2XZWwN84bTVA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="n3voL6kBSkeaDMOfAPSsBA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="fb38d8fc-424b-43ee-a36e-074bdc2e44c0" CvElementArea="535, 623, 412, 45" CvType="InputBox" DesignTimeRectangle="548, 628, 364, 35" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='ac-ember574' tag='SPAN' type='' class='placeholder-text me-0 ac-selected-label' aaname='Select or Add Salesperson ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Select or Add Salesperson' /&gt;" Guid="e349e970-726d-4711-ae49-717796e35757" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='ZInventoryRef' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fb38d8fc-424b-43ee-a36e-074bdc2e44c0" CvTextArea="312, 636, 96, 18" CvTextArgument="Salesperson" CvType="Text" DesignTimeRectangle="295, 624, 223, 42" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Salesperson' parentid='scroll-container' tag='LABEL' type='' class='col-form-label col-lg-2 ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Salesperson' /&gt;" Guid="93cda5bf-59b2-4527-af18-c1fc445f2178" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a7894a36e999bec8cfb258a94de0d9c6.png" xmlns="">0ELcDa1FrfUGyfGREQzrxxw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

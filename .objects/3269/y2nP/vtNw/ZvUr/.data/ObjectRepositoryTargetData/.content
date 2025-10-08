@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="i6I8ubR7z0ihu-tl0yblwg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="bcf0babc-f28a-4ddf-9713-99c595ffe27a" CvTextArea="391, 377, 236, 18" CvTextArgument="Type or click to select an item." CvType="Text" DesignTimeRectangle="383, 365, 510, 67" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='lineitems-section' tag='TABLE' /&gt;&lt;webctrl id='ember585' tableRow='2' tag='TEXTAREA' /&gt;" Guid="78f5ab31-873c-4ca3-82ea-0ab1f7e7be99" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='ZInventoryRef' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bcf0babc-f28a-4ddf-9713-99c595ffe27a" CvTextArea="326, 336, 94, 13" CvTextArgument="ITEM DETAILS" CvType="Text" DesignTimeRectangle="315, 322, 578, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='lineitems-section' tag='TABLE' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl aaname='Item Details' type='' tag='TH' class='line-item-column over-flow item-details' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='ITEM DETAILS' /&gt;" Guid="3af88eaa-ca2b-495a-9393-27aea30fbf8a" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="68399c015c18dd1b10f93cdcb2ba0129.png" xmlns="">0F03Q8A1c_0af87Vfj2NUvg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

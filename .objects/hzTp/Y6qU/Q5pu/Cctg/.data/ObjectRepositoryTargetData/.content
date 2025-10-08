@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="i4pzXHVInkSELLfNwJUecg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="dea44046-f56a-42d9-988e-87da623abf05" CvType="AnyWordGroup" DesignTimeRectangle="764, 243, 117, 36" ElementType="Text" FullSelectorArgument="&lt;webctrl aria-role='heading' parentid='entity-details-section' tag='DIV' /&gt;" Guid="fd33d723-3711-4791-95c4-faba6fc96389" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='ZInventoryRef' title='SO-00006 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="dea44046-f56a-42d9-988e-87da623abf05" CvTextArea="777, 315, 31, 16" CvTextArgument="Edit" CvType="Text" DesignTimeRectangle="779, 310, 29, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Edit' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Edit' /&gt;" Guid="0d3dd89c-f39c-4fba-8a4d-ae3b1ff5760c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b251fd0f68d2e106874742a93583526b.png" xmlns="">0kXQN1wqFNEiBbEL12q8lYg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

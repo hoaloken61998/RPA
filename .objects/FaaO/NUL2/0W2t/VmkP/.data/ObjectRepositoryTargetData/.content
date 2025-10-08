@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Onho6yUUTEep9pql6Bgg3w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="a4e95068-5bec-4e54-bdd3-d4c2fc3dfb1d" CvElementArea="379, 453, 513, 69" CvType="InputBox" DesignTimeRectangle="383, 454, 510, 66" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='lineitems-section' tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='TEXTAREA' /&gt;" Guid="dde2ac7a-73d1-43c4-88d0-f7d31dff064a" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a4e95068-5bec-4e54-bdd3-d4c2fc3dfb1d" CvTextArea="331, 371, 90, 17" CvTextArgument="Item Table" CvType="Text" DesignTimeRectangle="333, 366, 88, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='lineitems-table-body' tag='SPAN' type='' class='font-normal text-semibold ms-4' aaname='Item Table' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Item Table' /&gt;" Guid="5dcf828f-47be-41eb-b7cc-4aa9adec5ced" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2d79d252f9ed9e5c29b96d567f3c3ef2.png" xmlns="">09IUdpkDQRE-IeLj8ZnxRIQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

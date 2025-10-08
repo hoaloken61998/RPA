@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="j9XEDxehLUavSwsXJ-Bylg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="accounts.zoho.com/signin" CVScreenId="7bdd9f49-418a-4390-bdaf-412379b8b210" CvElementArea="473, 615, 502, 58" CvTextArea="701, 634, 45, 17" CvTextArgument="Next" CvType="Button" DesignTimeRectangle="475, 616, 498, 55" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='nextbtn' tag='BUTTON' type='' class='btn blue' aaname='Next' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Next' /&gt;" Guid="241fe42f-ad59-4b30-aafc-e63888ee76d0" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='ZInventoryRef' title='Zoho Accounts' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7bdd9f49-418a-4390-bdaf-412379b8b210" CvElementArea="473, 615, 502, 58" CvTextArea="701, 634, 45, 17" CvTextArgument="Next" CvType="Button" DesignTimeRectangle="703, 633, 42, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='nextbtn' tag='SPAN' type='' class='' aaname='Next' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Next' /&gt;" Guid="a2e4259e-651a-435e-8781-c0cca26a236a" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4337f9e322c499f2bf0bbd1c5d62af65.png" xmlns="">01GE1gIslyU6kOGIJSV7qZA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

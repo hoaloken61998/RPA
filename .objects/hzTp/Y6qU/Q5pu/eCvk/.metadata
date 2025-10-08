@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Billing Address",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "eCvkdvog40qOtVoEYEpp6g",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/eCvkdvog40qOtVoEYEpp6g",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/Q5puaEaUX0KBaM5wc3mC7Q",
+  "Created": "2025-10-05T16:33:44.1048129Z",
+  "Updated": "2025-10-05T16:33:44.1048129Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

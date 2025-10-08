@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_C9KwvVRbk6Bd8kUIaaveQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="cb5b27a6-86e0-44ff-9218-0ff3e9f4fd6b" CvElementArea="756, 189, 379, 46" CvType="InputBox" DesignTimeRectangle="760, 191, 375, 42" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='ember508' tag='INPUT' type='text' class='ember-text-field ember-view form-control' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="4144aa83-4339-4c30-904a-3903022b52df" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="cb5b27a6-86e0-44ff-9218-0ff3e9f4fd6b" CvElementArea="735, 201, 20, 23" CvTextArea="630, 205, 107, 18" CvTextArgument="Display Name" CvType="ArrowButton" DesignTimeRectangle="619, 191, 144, 42" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Display Name' tag='BUTTON' type='button' class='dropdown-toggle   btn btn-secondary discount-btn' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Display Name' /&gt;" Guid="b0b885f0-fc9f-47fe-a91b-c5112cdd842d" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2dbe83d9c7e6ab39a244b656126b8d74.png" xmlns="">0OUusA9osdkm8LSIpSSdHgA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="k1G3VQsMoE2W0cSRr6yPGw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="e1b75095-0342-4624-a473-d227b0f7db9a" CvTextArea="1024, 467, 32, 16" CvTextArgument="1.00" CvType="Text" DesignTimeRectangle="894, 454, 174, 42" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='lineitems-section' tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='INPUT' /&gt;" Guid="a73e978e-04c9-442d-82f0-e8dbf32564d9" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e1b75095-0342-4624-a473-d227b0f7db9a" CvTextArea="331, 371, 90, 17" CvTextArgument="Item Table" CvType="Text" DesignTimeRectangle="333, 366, 88, 28" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='lineitems-table-body' tag='SPAN' type='' class='font-normal text-semibold ms-4' aaname='Item Table' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Item Table' /&gt;" Guid="c40d5696-7b7c-4ed4-a36a-66ce7148538c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="675bfa2d4be862b0dc731b7d2d2bcf49.png" xmlns="">0NgH-iv_7Q0aNq7klbEWgzA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

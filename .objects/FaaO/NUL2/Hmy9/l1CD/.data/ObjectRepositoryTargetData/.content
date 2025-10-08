@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ajWlr0bDCkK_q4GkISOMAA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="99733605-2c65-41f1-a6cf-43870603cf9b" CvTextArea="848, 312, 108, 18" CvTextArgument="Ship Manually" CvType="Text" DesignTimeRectangle="838, 298, 142, 43" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="d8b4b260-453f-4e8a-b1fa-446728b46209" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="832, 249, 93, 36" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Ship ' tag='BUTTON' type='button' class='dropdown-toggle no-caret  details-menu-item nav-link over-flow ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Ship' /&gt;" Guid="08aa6bef-dcd9-4579-a678-f3b878d97d58" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="88c4d2a87b4a0bf644512d652c0bc32a.png" xmlns="">01O-POrup4UOuWQezn_H4Pw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

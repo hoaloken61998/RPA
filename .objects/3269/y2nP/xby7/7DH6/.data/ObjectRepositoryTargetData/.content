@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gQ2ra9uhskK35wkAbegpNQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="a907736f-43f5-496f-8492-4353f2770aff" CvElementArea="534, 334, 632, 44" CvType="InputBox" DesignTimeRectangle="548, 339, 587, 35" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='ac-ember565' tag='SPAN' type='' class='placeholder-text me-0 ac-selected-label' aaname='Select or add a customer ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Select or add a customer' /&gt;" Guid="f317a1e0-4287-40d9-a1ef-11d5e53f3bde" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="a907736f-43f5-496f-8492-4353f2770aff" CvTextArea="312, 347, 133, 16" CvTextArgument="Customer Name*" CvType="Text" DesignTimeRectangle="295, 335, 223, 42" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='col-form-label col-lg-2 required' aaname='Customer Name' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Customer Name' /&gt;" Guid="4bb182b4-8b7d-42d5-8efd-a73c3b7c282a" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="af89a2e4b191690c1a08eab9e8b34493.png" xmlns="">0-cYq3FOUNUqWAsCabDADhw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

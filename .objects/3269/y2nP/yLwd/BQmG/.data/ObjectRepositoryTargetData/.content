@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OsHqrIAthkKDNunl5cyeCA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="90d29260-bc42-4d39-b1e8-f11020ff04fb" CvElementArea="1711, 235, 89, 46" CvType="Button" DesignTimeRectangle="1714, 237, 85, 41" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname=' New' tag='BUTTON' type='' class='btn btn-primary d-flex align-items-center ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='New' /&gt;" Guid="06950e05-b391-4cdb-b681-0cd24c9b7de0" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="90d29260-bc42-4d39-b1e8-f11020ff04fb" CvElementArea="1711, 235, 89, 46" CvTextArea="1749, 251, 36, 15" CvTextArgument="New" CvType="Button" DesignTimeRectangle="1751, 245, 35, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='ms-2' tag='SPAN' type='' aaname='New' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='New' /&gt;" Guid="cbe469fb-ebf5-476e-b5b1-07b41de86a7d" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="a8aa6a5a88db0a7dcdf90aba472f95b9.png" xmlns="">0RS3WHIOhU0iEKvfCwGcv1w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

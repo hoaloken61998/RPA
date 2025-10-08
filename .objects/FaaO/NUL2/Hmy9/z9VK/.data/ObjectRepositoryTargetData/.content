@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gJw5cPeRv0yfoCqWyMEeTg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="336d307b-a199-4038-afd5-788b3087c8d6" CvElementArea="447, 959, 173, 42" CvType="Button" DesignTimeRectangle="589, 959, 29, 40" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Show dropdown menu' isleaf='1' tag='BUTTON' type='button' class='dropdown-toggle   btn dropdown-toggle-split btn-primary' aaname='' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:isleaf='fuzzy' fuzzylevel:isleaf='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="0d89cc07-0ea1-4398-8141-42779f562499" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3001a7511b5959e8cea371d1b41e320a.png" xmlns="">0qVUi1p-c1EyjIcUbKI52cw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

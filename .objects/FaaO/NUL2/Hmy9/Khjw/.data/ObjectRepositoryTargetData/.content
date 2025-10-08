@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QWxoqBiPnEy_01I_ARIq6Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="5e4040a5-8165-48cf-bfc8-32244b14b2da" CvTextArea="557, 455, 132, 19" CvTextArgument="Miss Chau Bui" CvType="Text" DesignTimeRectangle="521, 424, 225, 83" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='TD' /&gt;" Guid="3a182c96-34fa-4aca-b0e3-f7705ea67ee6" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5e4040a5-8165-48cf-bfc8-32244b14b2da" CvTextArea="557, 455, 132, 19" CvTextArgument="Miss Chau Bui" CvType="Text" DesignTimeRectangle="557, 454, 132, 20" ElementType="Text" Guid="25c70678-272a-4e59-9e4a-f214f12fbae9" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="820603b6d130f48ca8cf1bf7d538b535.png" xmlns="">0wdBG1sSyT0WJ0FqQlwVvGw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

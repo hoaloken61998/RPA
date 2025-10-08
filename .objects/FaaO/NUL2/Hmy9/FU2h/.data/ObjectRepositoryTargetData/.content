@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3UJl2C4nbUqstowp4OFQhA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="3405037f-6a83-4e1b-90e2-70078ca90302" CvTextArea="1303, 260, 53, 15" CvTextArgument="Create" CvType="Text" DesignTimeRectangle="1272, 249, 111, 36" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Create ' tag='BUTTON' type='button' class='dropdown-toggle no-caret  details-menu-item nav-link over-flow ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Create' /&gt;" Guid="32c6d278-d30f-41b9-aff4-3b391e515806" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SO-00004 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="3405037f-6a83-4e1b-90e2-70078ca90302" CvTextArea="1303, 260, 53, 15" CvTextArgument="Create" CvType="Text" DesignTimeRectangle="1306, 254, 51, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Create' class='text-truncate' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Create' /&gt;" Guid="d7b550e4-8061-4314-9b38-ac466dad286f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9fdb992b97e2ec3933d39ca5ce6dd743.png" xmlns="">0cKEKHrNGHUinD5eqTbIiyg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

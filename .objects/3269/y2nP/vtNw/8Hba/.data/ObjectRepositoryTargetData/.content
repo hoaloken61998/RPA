@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="lpR6FPY9mEWcuVnp5noX4A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="d6be89df-4451-4a2a-853f-8831cfa4282f" CvElementArea="665, 419, 382, 46" CvType="InputBox" DesignTimeRectangle="667, 420, 378, 43" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='ember449' tag='INPUT' type='text' class='ember-text-field form-control ac-search-txt ember-view is-invalid' placeholder='Select or type to add' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="169f8743-f4df-4d2e-8518-6ec928f4d545" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d6be89df-4451-4a2a-853f-8831cfa4282f" CvTextArea="457, 432, 133, 17" CvTextArgument="Display Name* I" CvType="Text" DesignTimeRectangle="441, 420, 208, 89" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='  ' type='' parentid='ember438' tag='LABEL' class='col-form-label col-lg-3' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Display Name' /&gt;" Guid="cb16454b-33f2-4ef6-884c-721a5dba3c2c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ff88070110aada964e9e26501d21c413.png" xmlns="">0pJzhCPO0Nkqk--WEkKJsnA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

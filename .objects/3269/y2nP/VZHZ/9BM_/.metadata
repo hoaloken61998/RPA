@@ -1,0 +1,14 @@
+﻿{
+  "Name": "email",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "9BM_i9hlgkCsdBImhXpLWw",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/9BM_i9hlgkCsdBImhXpLWw",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/VZHZjHzlLEuv7u9GWWBEAA",
+  "Created": "2025-10-04T07:09:16.0644219Z",
+  "Updated": "2025-10-04T07:09:16.0644219Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

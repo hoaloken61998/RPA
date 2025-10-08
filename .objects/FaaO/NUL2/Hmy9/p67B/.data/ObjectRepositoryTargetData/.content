@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6EKeLinp_0GX-gmSwNoTSg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="b6df4b6f-5bde-4795-9d91-d41d5cba6f2e" CvTextArea="863, 260, 36, 17" CvTextArgument="Ship" CvType="Text" DesignTimeRectangle="832, 249, 93, 36" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Ship ' tag='BUTTON' type='button' class='dropdown-toggle no-caret  details-menu-item nav-link over-flow ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Ship' /&gt;" Guid="d3b3f4bb-59dc-4b33-a104-b1baad295d67" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b6df4b6f-5bde-4795-9d91-d41d5cba6f2e" CvTextArea="863, 260, 36, 17" CvTextArgument="Ship" CvType="Text" DesignTimeRectangle="865, 254, 34, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='text-truncate' tag='SPAN' type='' aaname='Ship' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Ship' /&gt;" Guid="04cfd1da-a370-4935-8b94-0b0e10b893ac" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e447be0d5e4979c9ee2d2e71ff892e2a.png" xmlns="">06vIM2_oD8kSptYGZQZtU9Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

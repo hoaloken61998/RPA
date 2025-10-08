@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sales Orders",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "zwLJQovPxUKKPI4mo134lw",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/zwLJQovPxUKKPI4mo134lw",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/Zz5BYCLfX0ORUq1EmP7vQg",
+  "Created": "2025-10-05T15:40:15.6825544Z",
+  "Updated": "2025-10-05T15:40:15.6825544Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

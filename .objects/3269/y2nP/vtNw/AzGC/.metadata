@@ -1,0 +1,14 @@
+﻿{
+  "Name": "NO RESULTS FOUND",
+  "Type": "Element",
+  "TaxonomyType": "Listbox",
+  "Id": "AzGCkRtrTEm0d9d5O0BiUA",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/AzGCkRtrTEm0d9d5O0BiUA",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/vtNwfYY71kK3zO7NnlcChQ",
+  "Created": "2025-10-04T13:56:47.8054874Z",
+  "Updated": "2025-10-04T13:56:47.8054874Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="z-XATEXsWku0b4fAa2WHcQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="f858c8d2-efee-471b-bc77-72866e4845d5" CvElementArea="866, 552, 181, 46" CvType="InputBox" DesignTimeRectangle="869, 554, 176, 42" ElementType="InputBox" FullSelectorArgument="&lt;webctrl aria-label='Mobile' tag='INPUT' type='text' /&gt;" Guid="701e18bc-0c6a-4b88-8055-f732af020226" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="24dea5febfbd448fdc4c277086381de9.png" xmlns="">07WEBbNah1kqPcRIKV18Mlg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

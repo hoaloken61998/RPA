@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CpFRnTA4kUmKPSTXSv1teg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="60c1ab37-f415-4a11-9d75-993de0e96080" CvElementArea="505, 813, 101, 52" CvTextArea="522, 830, 66, 18" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="506, 813, 100, 52" ElementType="Text" Guid="16fcb188-09c2-4a6c-96e5-6d37c3883caa" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="60c1ab37-f415-4a11-9d75-993de0e96080" CvTextArea="375, 293, 494, 31" CvTextArgument="Schedule Email for INV-000027" CvType="Text" DesignTimeRectangle="377, 291, 1455, 36" ElementType="Text" FuzzySelectorArgument="&lt;webctrl isleaf='1' tag='H3' type='' class='' aaname='Schedule Email for INV-000027' matching:isleaf='fuzzy' fuzzylevel:isleaf='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Schedule Email for INV-000027' /&gt;" Guid="7ccd5b18-bcab-47a0-8ad7-05627ea4bfa1" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8f09345733beec1c0470ebc3b19de3cb.png" xmlns="">07kIALEyIBkmG0YxFiwbR_w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

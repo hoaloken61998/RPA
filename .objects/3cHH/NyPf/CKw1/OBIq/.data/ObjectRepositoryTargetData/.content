@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gcxaC4IvxkKVp3yGQ3j94w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="38f86fa0-f3e7-45eb-ac4b-f1d5f1700863" CvTextArea="85, 385, 43, 16" CvTextArgument="Sales" CvType="Text" DesignTimeRectangle="43, 380, 85, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Sales' tag='SPAN' type='' class='nav-name translatex-8 nav-text ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Sales' /&gt;" Guid="8ebf205c-ef8d-47af-9004-c30297b7514c" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='ZInventoryRef' title='Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="38f86fa0-f3e7-45eb-ac4b-f1d5f1700863" CvTextArea="85, 385, 43, 16" CvTextArgument="Sales" CvType="Text" DesignTimeRectangle="27, 373, 250, 38" ElementType="Button" FuzzySelectorArgument="&lt;webctrl parentid='ember185' tag='BUTTON' type='button' class='accordion-button ' aaname='  Sales   ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Sales' /&gt;" Guid="f4886ab9-a664-402e-afbd-e2a66a57c5f2" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="1323529e5f06649799ee307b261b1af4.png" xmlns="">0kk-2L2ss5kiYj232oBiH1A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

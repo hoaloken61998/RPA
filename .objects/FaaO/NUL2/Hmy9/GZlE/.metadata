@@ -1,0 +1,13 @@
+﻿{
+  "Name": "SHIPMENT ORDER",
+  "Type": "Element",
+  "Id": "GZlE0iHFs0Skc2eGTnpX6g",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/GZlE0iHFs0Skc2eGTnpX6g",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/Hmy9eaR2jEa1RyL93_F4uw",
+  "Created": "2025-10-06T07:45:21.3650246Z",
+  "Updated": "2025-10-06T07:45:21.3650246Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

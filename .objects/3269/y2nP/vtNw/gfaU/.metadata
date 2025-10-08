@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Shipping Charges",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "gfaUfxqoMUaKN_7UUZIfRQ",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/gfaUfxqoMUaKN_7UUZIfRQ",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/vtNwfYY71kK3zO7NnlcChQ",
+  "Created": "2025-10-05T16:10:11.6598037Z",
+  "Updated": "2025-10-05T16:10:11.6598037Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

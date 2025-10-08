@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YvllsIkJb0-mE_DeI6z54Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="accounts.zoho.com/signin" CVScreenId="b381cb0b-c6f8-4d56-8c4b-96f168832d6b" CvElementArea="472, 529, 503, 58" CvType="InputBox" DesignTimeRectangle="475, 531, 498, 55" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='login_id' tag='INPUT' /&gt;" Guid="23c81719-4057-4819-a923-443f8d1f7db9" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='ZInventoryRef' title='Zoho Accounts' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="240b11bdecd19d14e17058cd883bafe6.png" xmlns="">0z6jo-zqn70mGT6FOkcSMUw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

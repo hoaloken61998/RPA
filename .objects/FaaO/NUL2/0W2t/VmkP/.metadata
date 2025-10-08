@@ -1,0 +1,14 @@
+﻿{
+  "Name": "TEXTAREA ember557",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "VmkPJs9rLkm682Lbi_ccAA",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/VmkPJs9rLkm682Lbi_ccAA",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/0W2t7lXGzU6nXhSbMzk6Gg",
+  "Created": "2025-10-06T05:31:40.4465127Z",
+  "Updated": "2025-10-06T05:31:40.4465127Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

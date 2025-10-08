@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8Jua2BYFrUiyIvNfmuny7A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="accounts.zoho.com/signin" CVScreenId="d0401430-38d5-45a7-b72c-66a642388225" CvElementArea="472, 611, 502, 59" CvType="InputBox" DesignTimeRectangle="475, 613, 498, 55" ElementType="InputBoxPassword" FuzzySelectorArgument="&lt;webctrl id='password' tag='INPUT' type='password' class='textbox' placeholder='Enter password' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="ea798a5b-edf9-44dc-99db-1f0f86b91190" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='ZInventoryRef' title='Zoho Accounts' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="d0401430-38d5-45a7-b72c-66a642388225" CvElementArea="472, 529, 384, 60" CvType="InputBox" DesignTimeRectangle="476, 532, 293, 55" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='username' parentid='password_container' tag='DIV' type='' aaname='tranlh22411c@st.uel.edu.vn' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='tranlh22411c@st.uel.edu.vn' /&gt;" Guid="88dd1153-6a85-4db2-a5b7-bccd52d6bb95" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f44e661f3b7235d00fb97c1ad5176a77.png" xmlns="">0cOQiA2_JpU-0tDJZLspeew</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

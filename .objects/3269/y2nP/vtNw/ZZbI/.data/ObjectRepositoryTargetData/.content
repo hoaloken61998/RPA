@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QEF0QRzGAEqKedYsyUQuLA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="f858c8d2-efee-471b-bc77-72866e4845d5" CvElementArea="664, 791, 382, 47" CvType="InputBox" DesignTimeRectangle="667, 793, 378, 43" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='a04273898' tag='INPUT' type='text' class='ember-text-field ember-view form-control' aaname='Company ID  ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d18b91cf-ea9d-4ea4-a9b5-ab8c288a1b03" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f858c8d2-efee-471b-bc77-72866e4845d5" CvTextArea="459, 806, 111, 18" CvTextArgument="Company ID I" CvType="Text" DesignTimeRectangle="441, 793, 208, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='  ' parentid='paymentdetails-panel' tag='LABEL' type='' class=' col-form-label col-lg-3' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Company ID' /&gt;" Guid="6f7d4447-3a3a-449d-8478-be2e9a2a4e89" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e784decef4d3dd877f78609d58764215.png" xmlns="">0oKXR6iSj7kiNS53u_HBvow</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

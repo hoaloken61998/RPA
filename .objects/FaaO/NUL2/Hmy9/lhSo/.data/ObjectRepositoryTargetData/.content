@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vJlJVHcx_Eq87doF9OCbJQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="34286217-ea1e-484a-afec-f7106ba429c9" CvElementArea="754, 963, 69, 44" CvTextArea="769, 977, 38, 16" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="758, 965, 64, 40" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='ember792' tag='BUTTON' type='submit' class='btn btn-primary ember-view' aaname=' Save' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Save' /&gt;" Guid="4d91dd85-5dc4-4e97-aea8-c193434f4ff2" ScopeSelectorArgument="&lt;html app='msedge.exe' title='New Package | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="34286217-ea1e-484a-afec-f7106ba429c9" CvElementArea="754, 963, 69, 44" CvTextArea="769, 977, 38, 16" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="755, 963, 68, 44" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='ember792' tag='BUTTON' type='submit' class='btn btn-primary ember-view' aaname=' Save' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Save' /&gt;" Guid="6fac56a1-f2c5-4883-adf6-283c14f2d885" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bc4b9e2abf89f38e2f419dc65cb6a76f.png" xmlns="">029uC5_r5yEOl76LKdfm-bw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

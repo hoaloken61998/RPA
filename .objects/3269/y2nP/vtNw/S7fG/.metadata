@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Delivery Method",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "S7fG2svg50ur-7Hczvpw8A",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/S7fG2svg50ur-7Hczvpw8A",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/vtNwfYY71kK3zO7NnlcChQ",
+  "Created": "2025-10-05T16:02:37.2400705Z",
+  "Updated": "2025-10-05T16:02:37.2400705Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Ship Manually",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "l1CDLACmIUKWjpyPFTgWAA",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/l1CDLACmIUKWjpyPFTgWAA",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/Hmy9eaR2jEa1RyL93_F4uw",
+  "Created": "2025-10-06T07:42:29.4849152Z",
+  "Updated": "2025-10-06T07:42:29.4849152Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

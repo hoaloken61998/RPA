@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="I__zQFjlgk-WUzR9ljfJvg" Reference="RuTj8Bg-DkmjaxMUft0W4w/0JYfEOXUOkaJ7OKckVv-9g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="c7518251-aad3-4995-8d9d-ca72666a6e73" CvElementArea="665, 538, 382, 46" CvType="InputBox" DesignTimeRectangle="678, 731, 334, 35" ElementType="Text" Guid="bb7a50b1-f08b-4267-a866-6f86dff4b8b0" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c7518251-aad3-4995-8d9d-ca72666a6e73" CvTextArea="457, 551, 71, 18" CvTextArgument="Currency" CvType="Text" DesignTimeRectangle="441, 727, 208, 43" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Currency' parentid='paymentdetails-panel' tag='LABEL' type='' class='col-form-label col-lg-3 ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Currency' /&gt;" Guid="99d2b5e1-9b7f-47f2-837f-eeca36d1dd55" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="002c20feb72a974d3b5dc1a473ae7f69.png" xmlns="">0AjJUC4kaKUqINgRl2341dQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

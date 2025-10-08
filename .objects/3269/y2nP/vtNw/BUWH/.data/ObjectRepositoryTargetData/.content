@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="guh_Kfkj60qdWn6yo9oevw" Reference="RuTj8Bg-DkmjaxMUft0W4w/BUWHuSOS90upSvqSFRveSw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="70f90829-bfe9-4a8f-b0b8-c26625e509e0" CvElementArea="673, 390, 366, 44" CvType="InputBox" DesignTimeRectangle="673, 670, 366, 43" ElementType="InputBox" FullSelectorArgument="&lt;webctrl aria-label='Search' tag='INPUT' /&gt;" Guid="877f1948-4fd6-4233-906f-1b3eb31a598f" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="70f90829-bfe9-4a8f-b0b8-c26625e509e0" CvTextArea="457, 751, 128, 18" CvTextArgument="Portal Language" CvType="Text" DesignTimeRectangle="459, 624, 129, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Portal Language' class='pe-1' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Portal Language' /&gt;" Guid="f7a60dd4-df9a-4912-94b3-f522053c66b9" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="64ac6449932e24e1f6e0c1fa4e419ce5.png" xmlns="">0D3sUW10DPUqIJ2NvLN5S1A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

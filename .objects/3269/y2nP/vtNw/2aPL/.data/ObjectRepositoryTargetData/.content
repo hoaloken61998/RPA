@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kpUBQmPNNEC7YKumWZjgFA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="0a78b707-9ba1-415a-a7c8-f2bc32c0f36a" CvElementArea="616, 877, 247, 70" CvType="InputBox" DesignTimeRectangle="619, 878, 243, 67" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl aria-label='Address' tag='TEXTAREA' type='' class='ember-text-area ember-view form-control' placeholder='Street 1' aaname='Address' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="5979f6e4-f02d-418d-aea0-d0d10d930eb8" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0a78b707-9ba1-415a-a7c8-f2bc32c0f36a" CvTextArea="457, 891, 65, 16" CvTextArgument="Address" CvType="Text" DesignTimeRectangle="459, 886, 64, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Address' parentid='address-panel' tag='LABEL' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Address' /&gt;" Guid="123f97d6-bd30-43b3-8223-6eaec67c1fd8" SearchSteps="FuzzySelector, CV" />
+          <Target CVScreenId="0a78b707-9ba1-415a-a7c8-f2bc32c0f36a" CvTextArea="459, 697, 142, 22" CvTextArgument="Billing Address" CvType="Text" DesignTimeRectangle="459, 691, 443, 32" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Billing Address ' parentid='address-panel' tag='DIV' type='' class='pe-3 mb-5 text-medium font-large' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Billing Address' /&gt;" Guid="4b93127e-6031-4cf4-82dc-840b87ca1353" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0dd8e8b3a6fbea1c494664504761dd12.png" xmlns="">0o0Cm4q7Jz0ynRebiiYNWgA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

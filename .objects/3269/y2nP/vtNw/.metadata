@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Add New  Sales Orders  Zoho Inventory(1)",
+  "Type": "Screen",
+  "Id": "vtNwfYY71kK3zO7NnlcChQ",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/vtNwfYY71kK3zO7NnlcChQ",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/y2nP5unO706_MYfLJq6mdA",
+  "Created": "2025-10-04T13:34:17.0027652Z",
+  "Updated": "2025-10-04T13:34:17.0027652Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

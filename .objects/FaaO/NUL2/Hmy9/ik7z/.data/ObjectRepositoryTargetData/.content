@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="O8moNK_MEUGC8g2zT5x99g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="3644c465-0970-478b-9d34-8bdb96413147" CvTextArea="473, 921, 181, 16" CvTextArgument="L Save and Send Later" CvType="Text" DesignTimeRectangle="455, 908, 211, 43" ElementType="Button" Guid="864cb9e0-1052-4443-82d4-6d3447c84576" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="25739e53a4457b1d37eef63be1a75d2b.png" xmlns="">0HrpAknzmoECVy2jhXruaUw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

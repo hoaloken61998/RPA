@@ -1,0 +1,14 @@
+﻿{
+  "Name": "New Customer",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "_yQW60wlBE-0WlRcY27tsQ",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/_yQW60wlBE-0WlRcY27tsQ",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/vtNwfYY71kK3zO7NnlcChQ",
+  "Created": "2025-10-07T07:03:57.7292867Z",
+  "Updated": "2025-10-07T07:03:57.7292867Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

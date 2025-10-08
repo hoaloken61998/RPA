@@ -1,0 +1,12 @@
+﻿{
+  "Name": "explorer.exe",
+  "Type": "App",
+  "Id": "FaaO2Ye7_EOxBk6GEUo_MQ",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/FaaO2Ye7_EOxBk6GEUo_MQ",
+  "Created": "2025-10-04T12:16:01.9979541Z",
+  "Updated": "2025-10-04T12:16:01.9979541Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

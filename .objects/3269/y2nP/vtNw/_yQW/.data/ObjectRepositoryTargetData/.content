@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Szos_CGvBkCMyFwmOHwumw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="c0743ae9-7903-4494-a299-3088a1b5d80b" CvElementArea="886, 497, 164, 44" CvType="Button" DesignTimeRectangle="889, 499, 160, 40" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='BUTTON' /&gt;" Guid="02ed4451-9269-4d6f-9747-7183861fe1f7" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c0743ae9-7903-4494-a299-3088a1b5d80b" CvTextArea="616, 178, 281, 20" CvTextArgument="Advanced Customer Search" CvType="Text" DesignTimeRectangle="619, 172, 279, 34" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H4' type='' class='modal-title ' aaname=' Advanced Customer Search ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Advanced Customer Search' /&gt;" Guid="fe9ff9f9-89db-43e2-87a8-5cc9223fb338" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6591fd150f0c5784d5fd9bde7d9bfc31.png" xmlns="">08uOyuiYEYkWEIKg8uGJ25A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

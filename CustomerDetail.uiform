@@ -1,0 +1,164 @@
+﻿{
+  "Metadata": {
+    "Id": "68b1b471-e779-47c7-bd87-0e2af7e95eb8",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "Customer",
+    "Theme": "Default",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "label": "Customer Type",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "values": [
+          {
+            "label": "Individual",
+            "value": "individual",
+            "shortcut": ""
+          },
+          {
+            "label": "Business",
+            "value": "business",
+            "shortcut": ""
+          }
+        ],
+        "key": "customerType",
+        "type": "radio",
+        "input": true
+      },
+      {
+        "label": "Salutation",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "values": [
+          {
+            "label": "Mr.",
+            "value": "mr",
+            "shortcut": ""
+          },
+          {
+            "label": "Mrs.",
+            "value": "mrs",
+            "shortcut": ""
+          },
+          {
+            "label": "Ms.",
+            "value": "ms",
+            "shortcut": ""
+          },
+          {
+            "label": "Miss",
+            "value": "miss",
+            "shortcut": ""
+          },
+          {
+            "label": "Dr.",
+            "value": "dr",
+            "shortcut": ""
+          }
+        ],
+        "key": "salutation",
+        "type": "radio",
+        "input": true
+      },
+      {
+        "label": "First Name",
+        "tableView": true,
+        "key": "firstName",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Last Name",
+        "tableView": true,
+        "key": "lastName",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Company Name",
+        "tableView": true,
+        "key": "companyName",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Display Name",
+        "tableView": true,
+        "key": "customerName",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Email ",
+        "tableView": true,
+        "key": "email",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Work Phone",
+        "tableView": true,
+        "key": "workPhone",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Mobile",
+        "tableView": true,
+        "key": "mobile",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Tax Rate",
+        "optionsLabelPosition": "right",
+        "inline": false,
+        "tableView": false,
+        "values": [
+          {
+            "label": "VAT Standard (10%)",
+            "value": "vatStandard10",
+            "shortcut": ""
+          },
+          {
+            "label": "Environmental Tax (2%)",
+            "value": "environmentalTax2",
+            "shortcut": ""
+          },
+          {
+            "label": "Import Duty (7%)",
+            "value": "importDuty7",
+            "shortcut": ""
+          }
+        ],
+        "key": "taxRate",
+        "type": "radio",
+        "input": true
+      },
+      {
+        "label": "Company ID",
+        "tableView": true,
+        "key": "companyId",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "type": "button",
+        "label": "Submit",
+        "key": "submit",
+        "disableOnInvalid": true,
+        "input": true,
+        "tableView": false
+      }
+    ]
+  }
+}

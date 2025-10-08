@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="to-L9YDhIEm3YjC0gwWohw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" DesignTimeRectangle="14, 157, 1910, 867" FuzzySelectorArgument="&lt;webctrl type='' parentid='ember512' tag='DIV' class='modal fade d-block show nested-modal' aaname='' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='New Customer&amp;#xA;Customer Type &amp;#xA;Business&amp;#xA;Individual&amp;#xA;Primary Contact &amp;#xA;Company Name&amp;#xA;Display Name &amp;#xA;Email Address &amp;#xA;Phone &amp;#xA;Other Details&amp;#xA;Address&amp;#xA;Custom Fields&amp;#xA;Reporting Tags&amp;#xA;Remarks&amp;#xA;Billing Address&amp;#xA;Attention&amp;#xA;Country/Region&amp;#xA;Address&amp;#xA;City&amp;#xA;State&amp;#xA;ZIP Code&amp;#xA;Phone&amp;#xA;Fax Number&amp;#xA;Shipping Address (  Copy billing address )&amp;#xA;Attention&amp;#xA;Country/Region&amp;#xA;Address&amp;#xA;City&amp;#xA;State&amp;#xA;ZIP Code&amp;#xA;Phone&amp;#xA;Fax Number&amp;#xA;&amp;#xA;&amp;#xA;Note:&amp;#xA;Add and manage additional addresses from this Customers and Vendors details section.&amp;#xA;You can customise how customers&amp;apos; addresses are displayed in transaction PDFs. To do this, go to Settings &amp;gt; Preferences &amp;gt; Customers and Vendors, and navigate to the Address Format sections.&amp;#xA;Save&amp;#xA;Cancel' /&gt;" Guid="1218e86c-a3c9-4feb-96bb-e6ea8ef0261d" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e39ec593-3742-4c2d-a201-edb2d472571d" CvTextArea="71, 177, 102, 23" CvTextArgument="Inventory" CvType="Text" DesignTimeRectangle="72, 177, 101, 23" ElementType="Text" Guid="933ccbb1-e0b2-4bba-a91c-80833379b01f" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6104209542fe9928c91ef92e4fa67682.png" xmlns="">0RyRPG66lVECAhk2SqAm6gw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScroll</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

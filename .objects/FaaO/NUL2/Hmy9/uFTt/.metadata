@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Select or add a customer",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "uFTtycnWKEeetbQxcwhdNQ",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/uFTtycnWKEeetbQxcwhdNQ",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/Hmy9eaR2jEa1RyL93_F4uw",
+  "Created": "2025-10-06T04:59:52.2505307Z",
+  "Updated": "2025-10-06T04:59:52.2505307Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

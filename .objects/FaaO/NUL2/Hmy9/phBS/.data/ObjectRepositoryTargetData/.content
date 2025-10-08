@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IKxZefwblEWTyzmS3PL_1w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="e9489ae4-681d-498f-b2d0-4e11194436ee" CvElementArea="373, 291, 57, 54" CvType="Button" DesignTimeRectangle="377, 294, 52, 48" Guid="1e5f273d-3c55-4e99-83bb-344ee59c279b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Sales Orders | Zoho Inventory' /&gt;" SearchSteps="CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e9489ae4-681d-498f-b2d0-4e11194436ee" CvTextArea="449, 312, 159, 25" CvTextArgument="SHP-00026" CvType="Text" DesignTimeRectangle="452, 309, 155, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aria-role='heading' parentid='entity-details-section' tag='SPAN' type='' class='page-header-title' aaname='SHP-00026' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='SHP-00026' /&gt;" Guid="0dafb49b-9159-4738-b1eb-35fe90ba9a43" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="85c1208d3a53bd1b00963508f07a0662.png" xmlns="">0Q6zjTl6hbESpKCMuwSDq5w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

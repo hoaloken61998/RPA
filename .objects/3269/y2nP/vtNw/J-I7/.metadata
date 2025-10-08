@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Address",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "J-I7EYHTWEyvhZTu-QlxdA",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/J-I7EYHTWEyvhZTu-QlxdA",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/vtNwfYY71kK3zO7NnlcChQ",
+  "Created": "2025-10-05T03:17:48.4079941Z",
+  "Updated": "2025-10-05T03:17:48.4079941Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

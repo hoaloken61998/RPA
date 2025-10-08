@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="S7jHKpyFKEuyjaQgdoiQHg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="92f05f74-5891-43f5-8032-b497c6b7c3e0" CvTextArea="84, 471, 101, 16" CvTextArgument="Sales Orders" CvType="Text" DesignTimeRectangle="87, 466, 98, 26" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='                     Sales Orders                   ' tag='SPAN' /&gt;" Guid="75d88c02-3597-4492-91d2-56d86ee77ce9" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='ZInventoryRef' title='Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="54efa4977cdefb752f8eaeb6c6000f16.png" xmlns="">0s7VeGFUkN02y0zPcu8NKyA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

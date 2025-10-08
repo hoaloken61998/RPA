@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="zS7cl8HzzEmEElkgkLY2tw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="0fc897ce-9ef4-45b9-840f-c1f3cd47c6a1" CvTextArea="1256, 312, 68, 20" CvTextArgument="Package" CvType="Text" DesignTimeRectangle="1247, 298, 136, 43" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="6cd58849-088b-4a0c-b3d6-b471a0b9878e" ScopeSelectorArgument="&lt;html app='msedge.exe' title='SO-00004 | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="0fc897ce-9ef4-45b9-840f-c1f3cd47c6a1" CvTextArea="1303, 260, 53, 15" CvTextArgument="Create" CvType="Text" DesignTimeRectangle="1272, 249, 111, 36" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Create ' tag='BUTTON' type='button' class='dropdown-toggle no-caret  details-menu-item nav-link over-flow ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Create' /&gt;" Guid="c605528e-e6d7-4e7c-b386-1b8ed54941cf" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8fe0050df35b43791e90e8a1c9d79b39.png" xmlns="">0QNEnKEFaFkKx0AGRMDVSDA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

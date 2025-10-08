@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="xbs1N37EjkCymtdfx890pw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="2c40e4b3-3841-45b1-adfa-94a79ed00781" CvElementArea="1283, 400, 56, 54" CvType="Button" DesignTimeRectangle="1285, 402, 51, 51" ElementType="Button" FullSelectorArgument="&lt;webctrl parentid='customer-selection' tag='BUTTON' type='button' /&gt;" Guid="30701683-9588-4a97-889d-cc3370281881" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="2c40e4b3-3841-45b1-adfa-94a79ed00781" CvTextArea="375, 416, 160, 19" CvTextArgument="Customer Name*" CvType="Text" DesignTimeRectangle="355, 402, 238, 51" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='col-form-label col-lg-2 required' aaname='Customer Name' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Customer Name' /&gt;" Guid="f7abb57c-adb0-4420-b8bd-8e2b19be0ad6" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="92bd4fec86a35b3f6f425d8a9eb2a48e.png" xmlns="">0UvvbPldONk2IC2EcPlTBGA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

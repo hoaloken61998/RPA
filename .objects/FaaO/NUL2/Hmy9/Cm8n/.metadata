@@ -1,0 +1,13 @@
+﻿{
+  "Name": "INVOICE",
+  "Type": "Element",
+  "Id": "Cm8n3WTYjUqVltNDxhWydg",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/Cm8n3WTYjUqVltNDxhWydg",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/Hmy9eaR2jEa1RyL93_F4uw",
+  "Created": "2025-10-06T07:54:21.138894Z",
+  "Updated": "2025-10-06T07:54:21.138894Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

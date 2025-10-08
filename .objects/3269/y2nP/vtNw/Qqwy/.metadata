@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Business",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "QqwyRqS1b0uGWC1fbGi-oA",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/QqwyRqS1b0uGWC1fbGi-oA",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/vtNwfYY71kK3zO7NnlcChQ",
+  "Created": "2025-10-05T03:08:19.7448392Z",
+  "Updated": "2025-10-05T03:08:19.7448392Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

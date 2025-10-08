@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iY6c9hwpZEWCod8-VQ_Ldw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="cf64a6ef-a07c-42ef-8906-36fbe63a888d" CvElementArea="717, 295, 455, 56" CvType="InputBox" DesignTimeRectangle="721, 297, 449, 51" ElementType="InputBox" Guid="92268cd6-7139-40af-9c9a-e0fbcce2c0a4" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="cf64a6ef-a07c-42ef-8906-36fbe63a888d" CvElementArea="691, 307, 23, 26" CvTextArea="566, 311, 127, 24" CvTextArgument="Display Name" CvType="ArrowButton" DesignTimeRectangle="551, 297, 173, 51" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aaname='Display Name' tag='BUTTON' type='button' class='dropdown-toggle   btn btn-secondary discount-btn' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Display Name' /&gt;" Guid="63bbcb5b-c226-4a60-bdf3-44c28312f476" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2150f03818d2eae3cd45eed53f4d5b2d.png" xmlns="">0TpiDXIeqaE6dqyELg80tDw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

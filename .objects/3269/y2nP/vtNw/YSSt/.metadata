@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Customer Notes",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "YSStiOOfMECa5C8HPNK_EQ",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/YSStiOOfMECa5C8HPNK_EQ",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/vtNwfYY71kK3zO7NnlcChQ",
+  "Created": "2025-10-05T16:10:30.3267618Z",
+  "Updated": "2025-10-05T16:10:30.3267618Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XldLS7t3dEyjYDYQ9mfqWA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="bcf0babc-f28a-4ddf-9713-99c595ffe27a" CvElementArea="313, 723, 521, 69" CvType="InputBox" DesignTimeRectangle="314, 724, 520, 66" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl parentid='lineitems-table-body' tag='TEXTAREA' type='' class='ember-text-area form-control ember-view' placeholder='Enter any notes to be displayed in your transaction' aaname='Customer Notes' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="92749582-a41b-4ebd-927a-26a3ec508365" IsResponsive="True" ScopeSelectorArgument="&lt;html app='msedge.exe' htmlwindowname='ZInventoryRef' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bcf0babc-f28a-4ddf-9713-99c595ffe27a" CvTextArea="312, 696, 126, 16" CvTextArgument="Customer Notes" CvType="Text" DesignTimeRectangle="314, 691, 125, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='lineitems-table-body' tag='LABEL' type='' class='mb-2' aaname='Customer Notes' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Customer Notes' /&gt;" Guid="5ad6b327-581e-4025-ab37-47ecec01f2fe" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5790aa27b3cd010e588833aada629d4a.png" xmlns="">0SoDsdWy6eUOnUYkhHBRFMw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

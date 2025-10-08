@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Save and Confirm",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "8JR2jdLT4UmPe4vhPz3cLw",
+  "Reference": "RuTj8Bg-DkmjaxMUft0W4w/8JR2jdLT4UmPe4vhPz3cLw",
+  "ParentRef": "RuTj8Bg-DkmjaxMUft0W4w/vtNwfYY71kK3zO7NnlcChQ",
+  "Created": "2025-10-05T16:13:02.5177425Z",
+  "Updated": "2025-10-05T16:13:02.5177425Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

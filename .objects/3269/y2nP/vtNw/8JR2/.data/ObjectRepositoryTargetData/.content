@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mNKlCNYdfUq14_3fxxIQvg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="62635229-2558-4d7c-a832-adc1da597541" CvElementArea="453, 859, 192, 47" CvTextArea="493, 873, 137, 17" CvTextArgument="Save and Confirm" CvType="Button" DesignTimeRectangle="455, 861, 188, 43" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="98540d8d-047f-450d-8575-1ac794a057ca" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="62635229-2558-4d7c-a832-adc1da597541" CvElementArea="446, 958, 179, 49" CvTextArea="461, 975, 116, 15" CvTextArgument="Save and Send" CvType="Button" DesignTimeRectangle="449, 959, 142, 46" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='btn btn-primary ember-view' aaname=' Save and Send' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Save and Send' /&gt;" Guid="b1d548df-ae5a-4bc7-be58-f5e179cacbb1" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6e1aba7c6c5fd7353a6437fbb151b290.png" xmlns="">03LD8z45v0EmZYRyQ2UGIWA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

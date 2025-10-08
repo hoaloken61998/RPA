@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CaTRiFRA4E6gi0LvzzvgBQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="inventory.zoho.com/app/900689348" CVScreenId="5f725cd1-eb5b-4a66-9006-20f618d8fe62" CvElementArea="665, 753, 381, 45" CvType="InputBox" DesignTimeRectangle="678, 758, 334, 35" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='ac-ember410' tag='SPAN' type='' class='ac-selected-label ' aaname='English' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='English' /&gt;" Guid="282b625f-aea3-40b0-bc17-d5860115362b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Add New | Sales Orders | Zoho Inventory' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="5f725cd1-eb5b-4a66-9006-20f618d8fe62" CvTextArea="457, 766, 127, 18" CvTextArgument="Portal Language" CvType="Text" DesignTimeRectangle="459, 764, 129, 20" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Portal Language' class='pe-1' tag='SPAN' type='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Portal Language' /&gt;" Guid="5382e18c-2eb9-4f99-b55a-f01f1d0ad337" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d2d8eea348d7fce4d18e13f172a8f29b.png" xmlns="">0xDNKK9Rxx0CROAvnrGz7Pg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
